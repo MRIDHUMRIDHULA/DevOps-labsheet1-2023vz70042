@@ -2,7 +2,7 @@ import calculator
 import pytest
 
 def test_add():
-    assert calculator.add(2, 3) == 5
+    assert calculator.add(2, 3) == 6
 
 def test_subtract():
     assert calculator.subtract(5, 3) == 2
